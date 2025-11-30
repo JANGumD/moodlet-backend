@@ -29,6 +29,7 @@ pip 최신 버전
 🔧 3. 가상환경 설치 & 실행
 backend디렉토리에 설치하면 됨.
 
+3-1 가상환경 활성화
 ✔️ Windows
 python -m venv venv
 venv\Scripts\activate
@@ -47,10 +48,6 @@ pip install -r requirements.txt
 DATABASE_URL=postgresql://USER:PASSWORD@HOST:5432/DBNAME
 
 ⚠️ .env는 Git에 올리지 않습니다.
-
-🏗 6. 데이터베이스 마이그레이션 (Alembic 사용 시)
-
-초기 생성
 
 ▶️ 7. 서버 실행 (FastAPI)
 uvicorn main:app --reload
